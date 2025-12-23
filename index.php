@@ -190,3 +190,27 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     echo "The capital of {$country} is {$capital}.";
 }
 ?>
+
+<?php
+$capitals = array(
+    "USA" => "Washington D.C.",
+    "Japan" => "Kyoto",
+    "India" => "New Delhi"
+);
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $country = $_POST['country'];
+    $capital = $capitals[$country];
+    echo "The capital of {$country} is {$capital}.";
+}
+?>
+
+<?php
+if (isset($_POST['login'])) {
+    $username = $_POST['username'];
+    if (empty($username)) {
+        echo "Username is missing.";
+    } else {
+        echo "Hello {$username}";
+    }
+}
+?>
