@@ -111,3 +111,10 @@ switch ($grade) {
         echo "{$grade} is not a valid grade.";
 }
 ?>
+
+<br> 
+<?php //  13
+for ($i = 0; $i < 5; $i++) {
+    echo "Hello {$i}<br>";
+}
+?>
