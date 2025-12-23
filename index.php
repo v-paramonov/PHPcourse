@@ -67,3 +67,24 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     echo "Volume: {$volume} cm³<br>";
 }
 ?>
+
+<?php
+$age = 25;
+if ($age >= 18 && $age < 100) {
+    echo "You may enter the site.";
+} else if ($age >= 100) {
+    echo "You are too old to enter.";
+} else {
+    echo "You must be 18+ to enter.";
+}
+?>
+
+<?php
+$temp = 25;
+$isSunny = true;
+if ($temp >= 0 && $temp <= 30 && $isSunny) {
+    echo "The weather is good.";
+} else {
+    echo "The weather is bad.";
+}
+?>
